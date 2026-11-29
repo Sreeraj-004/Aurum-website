@@ -1,6 +1,8 @@
 export default function Hero() {
   return (
     <section className="hero">
+      <div className="hero-golden-light" />
+
       <div className="hero-content">
         <div className="eyebrow">
           <span className="eyebrow-line" />
@@ -40,8 +42,6 @@ export default function Hero() {
       </div>
 
       <div className="hero-image-container">
-        <div className="hero-image-glow" />
-
         <img
           src="/images/machine_png.png"
           alt="AURUM Gold Purity Analyzer"

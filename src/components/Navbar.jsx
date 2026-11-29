@@ -1,11 +1,11 @@
 export default function Navbar() {
   return (
     <nav className="navbar">
-      <a href="#" className="brand">
+      <a href="/" className="brand">
         <span className="brand-mark">A</span>
 
         <span className="brand-text">
-          AURUM
+          AURUM®
           <small>GOLD PURITY ANALYZER</small>
         </span>
       </a>

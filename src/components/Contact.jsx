@@ -1,6 +1,19 @@
+
 export default function Contact() {
   return (
     <section className="contact-section" id="contact">
+      <div className="contact-glow" />
+
+      {/* Real necklace image */}
+      <div className="contact-necklace">
+        <img
+          src="/images/necklace-img.png"
+          alt="Traditional gold necklace"
+          loading="lazy"
+        />
+      </div>
+
+      {/* Contact content */}
       <div className="contact-content">
         <div className="eyebrow">
           <span className="eyebrow-line" />
@@ -20,8 +33,8 @@ export default function Contact() {
           your business.
         </p>
 
-        <a href="https://wa.me/YOUR_PHONE_NUMBER" className="primary-button">
-          Get in Touch <span>↗</span>
+        <a href="tel:+919656153029" className="primary-button">
+          Call us <span>↗</span>
         </a>
 
         <div className="social-links">
@@ -46,7 +59,7 @@ export default function Contact() {
           </a>
 
           <a
-            href="https://wa.me/YOUR_PHONE_NUMBER"
+            href="https://wa.me/919656153029"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="WhatsApp"
@@ -55,6 +68,13 @@ export default function Contact() {
             <i className="fab fa-whatsapp" />
           </a>
 
+          <a
+            href="mailto:gayathrienterprisespkd@gmail.com"
+            aria-label="Email us"
+            className="social-button"
+          >
+            <i className="fas fa-envelope" />
+          </a>
           <a
             href="YOUR_GOOGLE_MAPS_URL"
             target="_blank"

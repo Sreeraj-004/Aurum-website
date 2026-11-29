@@ -7,7 +7,7 @@ const features = [
   },
   {
     number: "02",
-    title: "Detect counterfeit gold",
+    title: "Identify Fake Gold",
     description:
       "Identify plated, stuffed, alloyed, and suspicious ornaments with advanced analysis.",
   },
