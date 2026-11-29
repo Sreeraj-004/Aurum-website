@@ -34,9 +34,8 @@ export default function Contact() {
         </p>
 
         <a href="tel:+919656153029" className="primary-button">
-          Call us <span>↗</span>
+          Call us <i className="fas fa-phone" />
         </a>
-
         <div className="social-links">
           <a
             href="YOUR_YOUTUBE_URL"

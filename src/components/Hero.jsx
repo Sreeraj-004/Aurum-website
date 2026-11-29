@@ -50,7 +50,7 @@ export default function Hero() {
 
         <div className="image-label">
           <span className="label-dot" />
-          AURUM GOLD PURITY ANALYZER
+          AURUM® GOLD PURITY ANALYZER
         </div>
       </div>
     </section>
