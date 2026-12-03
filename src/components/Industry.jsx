@@ -1,45 +1,36 @@
 
 const industries = [
   {
+    number: "01",
     title: "Nationalised Banks",
-    description:
-      "Reliable gold purity verification for banking operations and gold-backed lending.",
-    image:
-      "/images/images.jpeg"
+    image: "/images/images.jpeg",
   },
   {
+    number: "02",
     title: "Private Sector Banks",
-    description:
-      "Precision analysis that supports confident gold valuation and customer service.",
-    image:
-      "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900&q=85",
+    image: "/images/oro.jpeg",
   },
   {
+    number: "03",
     title: "Co-operative Banks",
-    description:
-      "Accessible and dependable gold testing for cooperative banking institutions.",
-    image:
-      "/images/img.webp",
+    image: "/images/kerala.png",
   },
   {
+    number: "04",
     title: "NBFCs",
-    description:
-      "Efficient purity analysis for financial institutions offering secured lending.",
-    image:
-      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=900&q=85",
+    image: "/images/wincoast.jpeg",
   },
   {
+    number: "05",
     title: "Gold Loan Institutions",
-    description:
-      "Non-destructive gold testing for accurate appraisal and informed lending decisions.",
     image:
-      "https://images.unsplash.com/photo-1610375461246-83df859d849d?w=900&q=85",
+      "/images/muthoot.jpg",
   },
 ];
 
 export default function Industries() {
   return (
-    <section className="industries-section" id="industries">
+    <section className="industries-section industries-editorial" id="industries">
       <div className="industries-header">
         <div>
           <div className="eyebrow">
@@ -48,16 +39,21 @@ export default function Industries() {
           </div>
 
           <h2>
-            Built for the
+            Trusted Across the
             <br />
             <span>Gold Finance Industry.</span>
           </h2>
         </div>
+
+        <p className="industries-subtitle">
+          Precision gold analysis for institutions where
+          accuracy and trust matter.
+        </p>
       </div>
 
       <div className="industries-grid">
-        {industries.map((industry, index) => (
-          <article className="industry-card" key={industry.title}>
+        {industries.map((industry) => (
+          <article className="industry-card" key={industry.number}>
             <img
               src={industry.image}
               alt={industry.title}
@@ -68,12 +64,10 @@ export default function Industries() {
 
             <div className="industry-content">
               <span className="industry-number">
-                0{index + 1}
+                {industry.number}
               </span>
 
               <h3>{industry.title}</h3>
-
-              <p>{industry.description}</p>
 
               <span className="industry-arrow">↗</span>
             </div>

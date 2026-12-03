@@ -2155,3 +2155,221 @@ a {
     animation: none;
   }
 }
+
+
+/* Bright Industries Cards */
+.industries-bright .industry-card-bright {
+  background: #15130f;
+}
+
+/* Full brightness images */
+.industries-bright .industry-card-bright img {
+  opacity: 1;
+  filter: none;
+  transform: scale(1);
+  transition: transform 0.6s ease;
+}
+
+/* Remove the dark and golden overlay */
+.industries-bright .industry-card-bright .industry-overlay-bright {
+  background: transparent;
+  transition: none;
+}
+
+/* Keep text readable without dimming the image */
+.industries-bright .industry-card-bright .industry-content {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.85);
+}
+
+/* Slight image zoom on hover */
+@media (hover: hover) and (pointer: fine) {
+  .industries-bright .industry-card-bright:hover img {
+    opacity: 1;
+    filter: none;
+    transform: scale(1.06);
+  }
+}
+
+/* Mobile image visibility */
+@media (max-width: 600px) {
+  .industries-bright .industry-card-bright img {
+    opacity: 1;
+    filter: none;
+  }
+}
+
+
+
+/* =================================
+   INDUSTRIES - EDITORIAL REDESIGN
+================================= */
+
+.industries-editorial {
+  padding: 110px 8%;
+  background: #0b0b0b;
+}
+
+.industries-editorial .industries-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 40px;
+  margin-bottom: 55px;
+}
+
+.industries-editorial .industries-header h2 {
+  color: #f5f2eb;
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  line-height: 1.08;
+  font-weight: 500;
+  letter-spacing: -2px;
+}
+
+.industries-editorial .industries-header h2 span {
+  color: #d8b66a;
+}
+
+.industries-subtitle {
+  max-width: 300px;
+  color: #aaa69d;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  margin-bottom: 8px;
+}
+
+.industries-editorial .industries-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 18px;
+}
+
+.industries-editorial .industry-card {
+  grid-column: span 2;
+  position: relative;
+  height: 390px;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid rgba(216, 182, 106, 0.16);
+  border-radius: 5px;
+  background: #171512;
+}
+
+.industries-editorial .industry-card:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.industries-editorial .industry-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 1;
+  filter: none;
+  transform: scale(1);
+  transition: transform 0.7s ease;
+}
+
+.industries-editorial .industry-card:hover img {
+  transform: scale(1.055);
+}
+
+/* Minimal bottom gradient for title readability */
+.industries-editorial .industry-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.82) 0%,
+    rgba(0, 0, 0, 0.25) 30%,
+    transparent 65%
+  );
+  z-index: 0;
+}
+
+.industries-editorial .industry-content {
+  position: absolute;
+  inset: auto 25px 25px;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  gap: 12px;
+}
+
+.industries-editorial .industry-number {
+  grid-column: 1 / -1;
+  color: #e2c47e;
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+}
+
+.industries-editorial .industry-content h3 {
+  color: #fff;
+  font-size: clamp(1.2rem, 2vw, 1.65rem);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.industries-editorial .industry-arrow {
+  color: #e2c47e;
+  font-size: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.industries-editorial .industry-card:hover .industry-arrow {
+  transform: translate(4px, -4px);
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .industries-editorial {
+    padding: 80px 5%;
+  }
+
+  .industries-editorial .industries-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .industries-editorial .industry-card,
+  .industries-editorial .industry-card:nth-child(4) {
+    grid-column: auto;
+  }
+
+  .industries-editorial .industry-card {
+    height: 330px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .industries-editorial {
+    padding: 65px 5%;
+  }
+
+  .industries-editorial .industries-header {
+    display: block;
+    margin-bottom: 30px;
+  }
+
+  .industries-editorial .industries-header h2 {
+    font-size: 2.5rem;
+    letter-spacing: -1px;
+  }
+
+  .industries-subtitle {
+    margin-top: 18px;
+  }
+
+  .industries-editorial .industries-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .industries-editorial .industry-card,
+  .industries-editorial .industry-card:nth-child(4) {
+    grid-column: auto;
+    height: 320px;
+  }
+}
