@@ -27,7 +27,7 @@ export default function About() {
 
       <div className="about-badge">
         <img
-          src="/images/gayathri-logo.png"
+          src="/images/gayathri-logo-2.png"
           alt="Gayathri Enterprises logo"
           className="about-logo-image"
         />

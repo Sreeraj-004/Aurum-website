@@ -38,7 +38,7 @@ export default function Contact() {
         </a>
         <div className="social-links">
           <a
-            href="YOUR_YOUTUBE_URL"
+            href="https://www.youtube.com/@gayathrienterprisesg.ggrou5930"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="YouTube"
@@ -48,7 +48,7 @@ export default function Contact() {
           </a>
 
           <a
-            href="YOUR_INSTAGRAM_URL"
+            href="https://www.instagram.com/gayathrienterprisespkd"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Instagram"
@@ -75,13 +75,22 @@ export default function Contact() {
             <i className="fas fa-envelope" />
           </a>
           <a
-            href="YOUR_GOOGLE_MAPS_URL"
+            href="https://www.google.com/maps/search/?api=1&query=10.635392539284723,76.6202478053722"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Location"
             className="social-button"
           >
             <i className="fas fa-location-dot" />
+          </a>
+          <a
+            href="https://www.facebook.com/people/Gayathri-Enterprises-Pallavur-Palakkad/100063889368773/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+            className="social-button"
+          >
+            <i className="fab fa-facebook-f" />
           </a>
         </div>
 

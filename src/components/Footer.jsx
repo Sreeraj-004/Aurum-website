@@ -20,7 +20,7 @@ export default function Footer() {
 
         <div className="footer-contact">
           <div className="footer-contact-item">
-            <span className="footer-label">ADDRESS</span>
+            <span className="footer-label">MAIN ADDRESS</span>
             <p>
               Gayathri Tower,<br />
               Near Chinmaya Vidyalaya,<br />
