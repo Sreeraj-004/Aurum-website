@@ -54,7 +54,14 @@ a {
 .brand {
   display: flex;
   align-items: center;
-  gap: 12px;
+  text-decoration: none;
+}
+
+.brand-logo {
+  display: block;
+  width: 300px;
+  height: auto;
+  object-fit: contain;
 }
 
 .brand-mark {
@@ -225,6 +232,12 @@ a {
   align-items: center;
   gap: 14px;
   margin-top: 55px;
+}
+.make-in-india-logo {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 .trust-icon {
@@ -919,6 +932,23 @@ a {
   max-width: 320px;
 }
 
+
+
+.footer-brand-group {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.footer-brand-logo {
+  width: 300px;
+  height: auto;
+  object-fit: contain;
+}
+
+
+
 .footer .brand {
   display: inline-flex;
   align-items: center;
@@ -967,15 +997,17 @@ a {
   line-height: 1.7;
 }
 
+
 .footer-contact {
   display: flex;
-  gap: 90px;
+  gap: 65px;
 }
 
 .footer-contact-item {
   display: flex;
   flex-direction: column;
   gap: 12px;
+  min-width: 0;
 }
 
 .footer-label {
@@ -1022,9 +1054,9 @@ a {
 }
 
 /* Tablet */
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
   .footer-contact {
-    gap: 40px;
+    gap: 30px;
   }
 }
 
@@ -1921,8 +1953,8 @@ a {
 }
 
 .contact-content .social-button {
-  width: 40px;
-  height: 40px;
+  width: 48px;
+  height: 48px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1931,6 +1963,10 @@ a {
   color: #d4af65;
   text-decoration: none;
   transition: all 0.3s ease;
+}
+
+.contact-content .social-button i {
+  font-size: 22px;
 }
 
 .contact-content .social-button:hover {
@@ -2372,4 +2408,41 @@ a {
     grid-column: auto;
     height: 320px;
   }
+}
+
+
+
+/* Original social media brand colours */
+
+.social-button .fa-youtube {
+  color: #FF0000;
+}
+
+.social-button .fa-instagram {
+  color: #E4405F;
+}
+
+.social-button .fa-whatsapp {
+  color: #25D366;
+}
+
+.social-button .fa-facebook-f {
+  color: #1877F2;
+}
+
+.social-button .fa-envelope {
+  color: #D44638;
+}
+
+.social-button .fa-location-dot {
+  color: #EA4335;
+}
+
+/* Hover effect */
+.social-button {
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.social-button:hover {
+  transform: translateY(-4px);
 }

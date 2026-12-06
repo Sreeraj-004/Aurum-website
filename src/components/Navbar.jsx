@@ -1,13 +1,13 @@
+
 export default function Navbar() {
   return (
     <nav className="navbar">
       <a href="/" className="brand">
-        <span className="brand-mark">A</span>
-
-        <span className="brand-text">
-          AURUM®
-          <small>GOLD PURITY ANALYZER</small>
-        </span>
+        <img
+          src="/images/navbar-logo.png"
+          alt="AURUM Gold Purity Analyzer"
+          className="brand-logo"
+        />
       </a>
 
       <div className="nav-links">

@@ -75,7 +75,7 @@ export default function Contact() {
             <i className="fas fa-envelope" />
           </a>
           <a
-            href="https://www.google.com/maps/search/?api=1&query=10.635392539284723,76.6202478053722"
+            href="https://maps.app.goo.gl/NihWwnADcdWLspWz9"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Location"

@@ -4,20 +4,29 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer-main">
         <div className="footer-brand-section">
-          <a href="/" className="brand">
-            <span className="brand-mark">A</span>
+          <div className="footer-brand-group">
+            <a href="/" className="brand">
+              <span className="brand-mark">A</span>
 
-            <span className="brand-text">
-              AURUM®
-              <small>GOLD PURITY ANALYZER</small>
-            </span>
-          </a>
+              <span className="brand-text">
+                AURUM®
+                <small>GOLD PURITY ANALYZER</small>
+              </span>
+            </a>
+
+            <img
+              src="/images/navbar-logo.png"
+              alt="AURUM Logo"
+              className="footer-brand-logo"
+            />
+          </div>
 
           <p>
             Precision engineered. Confidence delivered.
           </p>
         </div>
 
+        
         <div className="footer-contact">
           <div className="footer-contact-item">
             <span className="footer-label">MAIN ADDRESS</span>
@@ -30,11 +39,20 @@ export default function Footer() {
           </div>
 
           <div className="footer-contact-item">
+            <span className="footer-label">SISTER CONCERNS</span>
+            <p>
+              Gautham Store<br />
+              Gayus Bakery and Cool Bar
+            </p>
+          </div>
+
+          <div className="footer-contact-item">
             <span className="footer-label">CONTACT</span>
             <a href="tel:+919656153029">+91 96561 53029</a>
             <a href="tel:+914912572209">0491 2572209</a>
           </div>
         </div>
+
       </div>
 
       <div className="footer-bottom">

@@ -31,14 +31,20 @@ export default function Hero() {
           </a>
         </div>
 
+        
         <div className="hero-trust">
-          <div className="trust-icon">✦</div>
+          <img
+            src="/images/make-in-india.png"
+            alt="Make in India"
+            className="make-in-india-logo"
+          />
 
           <div>
             <strong>Made in India</strong>
             <span>Engineered for gold professionals</span>
           </div>
         </div>
+
       </div>
 
       <div className="hero-image-container">
