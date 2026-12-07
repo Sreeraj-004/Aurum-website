@@ -32,24 +32,42 @@ export default function Hero() {
         </div>
 
         
+        
         <div className="hero-trust">
-          <img
-            src="/images/make-in-india.png"
-            alt="Make in India"
-            className="make-in-india-logo"
-          />
+          <div className="trust-item">
+            <img
+              src="/images/make-in-india.png"
+              alt="Make in India"
+              className="make-in-india-logo"
+            />
 
-          <div>
-            <strong>Made in India</strong>
-            <span>Engineered for gold professionals</span>
+            <div>
+              <strong>Made in India</strong>
+              <span>Engineered for gold professionals</span>
+            </div>
+          </div>
+
+          <div className="trust-divider" />
+
+          <div className="trust-item">
+            <div className="iso-mark">
+              ISO
+              <span>9001:2015</span>
+            </div>
+
+            <div>
+              <strong>ISO 9001:2015</strong>
+              <span>Quality Management System</span>
+            </div>
           </div>
         </div>
+
 
       </div>
 
       <div className="hero-image-container">
         <img
-          src="/images/machine_png.png"
+          src="/images/7700a.png"
           alt="AURUM Gold Purity Analyzer"
           className="hero-product-image"
         />

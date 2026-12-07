@@ -7,7 +7,7 @@ const products = [
     id: "7700",
     name: "AURUM 7700",
     category: "MAJOR MODEL",
-    image: "/images/7700.png",
+    image: "/images/7700a.png",
     capacity: "1 mg – 600 g",
     description:
       "A powerful and feature-rich gold analysis solution designed for professional environments.",
@@ -21,7 +21,7 @@ const products = [
     id: "7707",
     name: "AURUM 7707",
     category: "MID-SIZE MODEL",
-    image: "/images/7707.png",
+    image: "/images/7707a.png",
     capacity: "10 mg – 600 g",
     description:
       "A balanced solution offering reliable gold analysis in a medium-sized machine.",
@@ -34,7 +34,7 @@ const products = [
     id: "7701",
     name: "AURUM 7701",
     category: "COMPACT MODEL",
-    image: "/images/7701.png",
+    image: "/images/7701a.png",
     capacity: "10 mg – 600 g",
     description:
       "A compact gold analysis solution designed for businesses that prefer a smaller machine footprint.",

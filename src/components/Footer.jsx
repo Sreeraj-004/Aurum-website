@@ -50,6 +50,7 @@ export default function Footer() {
             <span className="footer-label">CONTACT</span>
             <a href="tel:+919656153029">+91 96561 53029</a>
             <a href="tel:+914912572209">0491 2572209</a>
+            <a href="mailto:gayathrienterprisespkd@gmail.com">gayathrienterprisespkd@gmail.com</a>
           </div>
         </div>
 
