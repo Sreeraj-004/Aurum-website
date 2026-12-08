@@ -9,6 +9,7 @@ const products = [
     category: "MAJOR MODEL",
     image: "/images/7700a.png",
     capacity: "1 mg – 600 g",
+    videoUrl: "https://youtu.be/R4nK5slAiFw?si=IojVFPphZ2o4PXUX",
     description:
       "A powerful and feature-rich gold analysis solution designed for professional environments.",
     features: [
@@ -23,6 +24,7 @@ const products = [
     category: "MID-SIZE MODEL",
     image: "/images/7707a.png",
     capacity: "10 mg – 600 g",
+    videoUrl: "https://youtu.be/A2s9BeIf_RQ?si=R_bybcTR-ADoEE4g",
     description:
       "A balanced solution offering reliable gold analysis in a medium-sized machine.",
     features: [
@@ -36,6 +38,7 @@ const products = [
     category: "COMPACT MODEL",
     image: "/images/7701a.png",
     capacity: "10 mg – 600 g",
+    videoUrl: "",
     description:
       "A compact gold analysis solution designed for businesses that prefer a smaller machine footprint.",
     features: [
@@ -163,14 +166,32 @@ export default function OurProducts() {
               ))}
             </div>
 
-            {/* Enquiry CTA */}
-            <a
-              href="#contact"
-              className="product-enquiry-button"
-            >
-              Enquire about this model
-              <span aria-hidden="true">↗</span>
-            </a>
+            {/* Product Actions */}
+            <div className="product-actions">
+              <a
+                href="#contact"
+                className="product-enquiry-button"
+              >
+                Enquire about this model
+                <span aria-hidden="true">↗</span>
+              </a>
+
+              {activeProduct.videoUrl && (
+                <a
+                  href={activeProduct.videoUrl}
+                  className="product-video-button"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Watch ${activeProduct.name} product video on YouTube`}
+                >
+                  <i
+                    className="fab fa-youtube"
+                    aria-hidden="true"
+                  />
+                  Watch product video
+                </a>
+              )}
+            </div>
           </div>
         </div>
       </div>
