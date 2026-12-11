@@ -1,12 +1,13 @@
+
 export default function Hero() {
   return (
     <section className="hero">
       <div className="hero-golden-light" />
 
       <div className="hero-content">
-        <div className="eyebrow">
+        <div className="eyebrow hero-manufacturer">
           <span className="eyebrow-line" />
-          PRECISION. TRUST. TECHNOLOGY.
+          TRUSTED MANUFACTURER OF GOLD PURITY ANALYZERS
         </div>
 
         <h1>
@@ -31,9 +32,8 @@ export default function Hero() {
           </a>
         </div>
 
-        
-        
         <div className="hero-trust">
+          {/* Made in India */}
           <div className="trust-item">
             <img
               src="/images/make-in-india.png"
@@ -49,6 +49,7 @@ export default function Hero() {
 
           <div className="trust-divider" />
 
+          {/* ISO Certification */}
           <div className="trust-item">
             <div className="iso-mark">
               ISO
@@ -60,9 +61,8 @@ export default function Hero() {
               <span>Quality Management System</span>
             </div>
           </div>
+
         </div>
-
-
       </div>
 
       <div className="hero-image-container">
